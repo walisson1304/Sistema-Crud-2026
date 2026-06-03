@@ -1,0 +1,122 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+    padding: 24px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 24px 28px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 14px;
+}
+
+h1 { font-size: 22px; color: #111827; }
+
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #e5e7eb;
+    color: #111827;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: opacity .2s;
+}
+.btn:hover { opacity: .85; }
+
+.btn-primary    { background: #2563eb; color: #fff; }
+.btn-secundario { background: #9ca3af; color: #fff; }
+.btn-editar     { background: #f59e0b; color: #fff; }
+.btn-excluir    { background: #dc2626; color: #fff; }
+
+.form-busca {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+.form-busca input {
+    flex: 1;
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+.tabela th, .tabela td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+.tabela th {
+    background: #f9fafb;
+    font-weight: 600;
+    color: #374151;
+}
+.tabela tr:hover td { background: #f9fafb; }
+
+.acoes { display: flex; gap: 6px; }
+.vazio { text-align: center; color: #6b7280; padding: 20px; }
+
+.form-produto {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 700px;
+}
+.form-produto label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    gap: 6px;
+}
+.form-produto input,
+.form-produto textarea {
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+.form-produto .linha {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+.form-produto button { align-self: flex-start; }
+
+.alerta {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+.alerta.erro {
+    background: #fee2e2;
+    color: #991b1b;
+}

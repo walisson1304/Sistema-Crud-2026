@@ -1,0 +1,52 @@
+================================
+CRUD DE PRODUTOS - PHP + MariaDB
+================================
+
+COMO INSTALAR NO XAMPP
+----------------------
+1. Instale e abra o XAMPP. Inicie os serviços "Apache" e "MySQL".
+
+2. Copie a pasta "crud-produtos" inteira para dentro de:
+       C:\xampp\htdocs\
+
+   Caminho final: C:\xampp\htdocs\crud-produtos\
+
+3. Crie o banco de dados:
+   - Abra no navegador: http://localhost/phpmyadmin
+   - Clique em "Importar"
+   - Selecione o arquivo: crud-produtos/banco.sql
+   - Clique em "Executar"
+
+   (Isso cria o banco "loja_estoque" e a tabela "produtos".)
+
+4. Se sua senha do MySQL não for vazia, edite:
+       config/conexao.php
+   e ajuste $usuario e $senha.
+
+5. Acesse no navegador:
+       http://localhost/crud-produtos/
+
+ESTRUTURA DE ARQUIVOS
+---------------------
+crud-produtos/
+├── banco.sql              -> script SQL do banco
+├── index.php              -> listagem + pesquisa
+├── cadastrar.php          -> formulário de cadastro
+├── editar.php             -> formulário de edição
+├── excluir.php            -> remoção do produto
+├── config/
+│    └── conexao.php       -> conexão PDO com o MariaDB
+├── css/
+│    └── style.css         -> estilos
+└── js/
+     └── script.js         -> confirm() de exclusão + validação
+
+FUNCIONALIDADES
+---------------
+- Cadastrar produto (nome, descrição, categoria, quantidade, preço, data)
+- Listar todos os produtos em tabela
+- Editar produto existente
+- Excluir produto com confirm() do JavaScript
+- Pesquisar por nome OU categoria
+
+Bons estudos!
